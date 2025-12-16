@@ -1,0 +1,10 @@
+{
+    "folders": [
+        {
+            "path": "Sales"
+        }
+    ],
+    "settings": {
+        "SAP HANA Database Explorer.ShowXsAdvancedConnections": true
+    }
+}

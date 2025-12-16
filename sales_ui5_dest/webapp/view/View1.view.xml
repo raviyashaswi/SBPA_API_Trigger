@@ -1,0 +1,28 @@
+<mvc:View controllerName="salesui5dest.controller.View1"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns:form="sap.ui.layout.form"
+    xmlns="sap.m">
+    <Page id="_IDGenPage1" title="Create Order">
+        <content>
+            <Panel id="_IDGenPanel" headerText="Order Details" class="sapUiResponsiveMargin">
+                <form:SimpleForm id="_IDGenSimpleForm" editable="true" layout="ResponsiveGridLayout" class="sapUiResponsiveMargin">
+                    <form:content>
+                        
+                        <Label id="_IDGenLabel" text="Order ID" required="true"/>
+                        <Input id="orderIdInput" placeholder="Enter Order ID"/>
+                        
+                        <Label id="_IDGenLabel1" text="Customer Name" required="true"/>
+                        <Input id="customerNameInput" placeholder="Enter Customer Name"/>
+                        
+                        <Label id="_IDGenLabel2" text="Order Amount" required="true"/>
+                        <Input id="orderAmountInput" type="Number" placeholder="Enter Amount"/>
+                        <Label id="_IDGenLabel3" text="Expected Delivery Date" required="true"/>
+                        <DatePicker id="deliveryDateInput" placeholder="Select Date"/>
+                    </form:content>
+                </form:SimpleForm>
+                
+                <Button id="_IDGenButton" text="Submit" press="onSubmit" type="Emphasized" class="sapUiMediumMarginTop"/>
+            </Panel>
+        </content>
+    </Page>
+</mvc:View>

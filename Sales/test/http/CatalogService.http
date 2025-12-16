@@ -1,0 +1,45 @@
+@server=http://localhost:4004
+@username=alice
+@password=
+
+
+### Orders
+# @name Orders_GET
+GET {{server}}/cat/Orders
+Authorization: Basic {{username}}:{{password}}
+
+
+### Orders
+# @name Orders_POST
+POST {{server}}/cat/Orders
+Content-Type: application/json
+Authorization: Basic {{username}}:{{password}}
+
+{
+  "orderID": "55",
+  "customerName": "customerName-881583",
+  "orderAmount": 45,
+  "expectedDeliveryDate": "2006-05-17"
+}
+
+
+### Orders
+# @name Orders_PATCH
+PATCH {{server}}/cat/Orders/881583ef-dfdf-490e-a6fa-6b5804b2da91
+Content-Type: application/json
+Authorization: Basic {{username}}:{{password}}
+
+{
+  "ID": "881583ef-dfdf-490e-a6fa-6b5804b2da91",
+  "orderID": 55,
+  "customerName": "customerName-881583",
+  "orderAmount": 45,
+  "expectedDeliveryDate": "2006-05-17"
+}
+
+
+### Orders
+# @name Orders_DELETE
+DELETE {{server}}/cat/Orders/881583ef-dfdf-490e-a6fa-6b5804b2da91
+Content-Type: application/json
+Authorization: Basic {{username}}:{{password}}
